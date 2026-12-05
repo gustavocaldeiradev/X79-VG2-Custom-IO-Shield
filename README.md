@@ -2,7 +2,7 @@
 
 **Reverse engineering · Hardware design · Rapid prototyping**
 
-[Português](README.pt-PT.md) | [Download the tested A4 template](templates/IO_Shield_A4_Rev2.pdf) | [3D model (experimental)](models/IO_Shield_Rev2_flat.stl)
+[Português](README.pt-PT.md) | [Download the tested A4 template](templates/IO_Shield_A4_Rev2.pdf) | [Flat STL](models/IO_Shield_Rev2_flat.stl) | [V3.0 Snap-Fit Beta](models/IO_Shield_X79_V3_SnapFit.stl)
 
 ![Handmade I/O shield installed in the PC case](photos/05-final-installation.jpg)
 
@@ -20,8 +20,30 @@ The final handmade part is installed. The printable 3D models are provided as ex
 | [Rev. 2 JPG](templates/IO_Shield_A4_Rev2.jpg) | Raster copy of the PDF, 300 dpi | Check print scale |
 | [Rev. 2 STL](models/IO_Shield_Rev2_flat.stl) | Flat 1.5 mm plate derived from Rev. 2 | Digitally checked; not printed |
 | [OpenSCAD source](models/IO_Shield_Rev2.scad) | Editable parametric model in millimetres | Experimental |
+| [V3.0 Snap-Fit STL](models/IO_Shield_X79_V3_SnapFit.stl) | Stepped shield with eight intended retention clips | Beta; not printed |
+| [V3.0 OpenSCAD](models/IO_Shield_X79_V3_SnapFit.scad) | Editable parametric snap-fit design | Beta; not physically validated |
 | [Rev. 1 PDF](templates/IO_Shield_A4_Rev1.pdf) | Earlier paper prototype | Superseded |
 | [Rev. 1 STL variants](models/legacy/) | Original flat and rimmed models | Superseded; not printed |
+
+## V3.0 Snap-Fit Beta
+
+V3.0 adds a stepped mounting body to the inner retention flange while retaining the six Rev. 2 connector opening coordinates. Installation is intended from inside the case.
+
+| Feature | Nominal dimension |
+| --- | ---: |
+| Inner flange | 162.3 × 48 mm |
+| Insertion body | 158.3 × 44 mm |
+| Reference ATX aperture | 158.75 × 44.45 mm |
+| Base thickness | 1 mm |
+| Insertion body height above base | 2 mm |
+| Nominal total thickness | 3 mm |
+| Catch projection | 0.35 mm |
+| Intended chassis clearance | 1.4 mm |
+| Intended retention clips | 8 |
+
+**Status: experimental beta.** Fit, clip flexibility and assembly have not been validated with a physical print. PETG is suggested for initial trials; measure the actual chassis opening and sheet thickness and inspect the geometry in a slicer before printing. Do not force the part near the motherboard. The handmade Rev. 2 remains the physically tested version.
+
+[Download V3.0 STL](models/IO_Shield_X79_V3_SnapFit.stl) · [V3.0 OpenSCAD source](models/IO_Shield_X79_V3_SnapFit.scad)
 
 ## Development process
 
