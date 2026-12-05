@@ -2,7 +2,7 @@
 
 **Engenharia inversa · Design de hardware · Prototipagem**
 
-[English](README.md) | [Descarregar PDF A4 testado](templates/IO_Shield_A4_Rev2.pdf) | [Modelo 3D experimental](models/IO_Shield_Rev2_flat.stl)
+[English](README.md) | [Descarregar PDF A4 testado](templates/IO_Shield_A4_Rev2.pdf) | [STL plano](models/IO_Shield_Rev2_flat.stl) | [V3.0 Snap-Fit Beta](models/IO_Shield_X79_V3_SnapFit.stl)
 
 ![I/O Shield fabricado à mão e instalado](photos/05-final-installation.jpg)
 
@@ -20,8 +20,30 @@ A inteligência artificial auxiliou o desenho digital e as revisões; as mediç�
 | [JPG Rev. 2](templates/IO_Shield_A4_Rev2.jpg) | Imagem do PDF, 300 dpi | Confirmar escala |
 | [STL Rev. 2](models/IO_Shield_Rev2_flat.stl) | Chapa plana de 1,5 mm | Verificação digital; não impresso |
 | [OpenSCAD](models/IO_Shield_Rev2.scad) | Modelo paramétrico editável em milímetros | Experimental |
+| [V3.0 Snap-Fit STL](models/IO_Shield_X79_V3_SnapFit.stl) | Modelo com rebordo e oito patilhas previstas | Beta; não impresso |
+| [V3.0 OpenSCAD](models/IO_Shield_X79_V3_SnapFit.scad) | Modelo paramétrico editável do encaixe | Beta; não validado fisicamente |
 | [PDF Rev. 1](templates/IO_Shield_A4_Rev1.pdf) | Primeiro protótipo em papel | Substituído |
 | [STL Rev. 1](models/legacy/) | Versões originais plana e com rebordo | Substituídas; não impressas |
+
+## V3.0 Snap-Fit Beta
+
+A V3.0 acrescenta um corpo de encaixe à base de retenção interior e conserva as coordenadas dos seis recortes da Rev. 2. A montagem está prevista pelo interior da caixa.
+
+| Característica | Dimensão nominal |
+| --- | ---: |
+| Base interior | 162,3 × 48 mm |
+| Corpo de encaixe | 158,3 × 44 mm |
+| Abertura ATX de referência | 158,75 × 44,45 mm |
+| Espessura da base | 1 mm |
+| Altura do corpo acima da base | 2 mm |
+| Espessura total nominal | 3 mm |
+| Saliência das patilhas | 0,35 mm |
+| Folga prevista para a chapa | 1,4 mm |
+| Patilhas previstas | 8 |
+
+**Estado: beta experimental.** O encaixe, a flexibilidade das patilhas e a montagem ainda não foram validados numa impressão real. Recomenda-se PETG para os primeiros ensaios, medir a abertura e a espessura da chapa da caixa e verificar a geometria no slicer antes de imprimir. Não forçar o encaixe junto da motherboard. A Rev. 2 manual continua a ser a versão testada fisicamente.
+
+[Descarregar STL V3.0](models/IO_Shield_X79_V3_SnapFit.stl) · [Código OpenSCAD V3.0](models/IO_Shield_X79_V3_SnapFit.scad)
 
 ## Desenvolvimento
 
